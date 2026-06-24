@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Travel Website</title>
+</head>
+<body>
+
+    <h1>🌍 Welcome to Travel World 🌍</h1>
+
+    <h2>Popular Destinations</h2>
+    <ul>
+        <li>Goa</li>
+        <li>Manali</li>
+        <li>Kashmir</li>
+        <li>Jaipur</li>
+    </ul>
+
+    <h2>Tour Packages</h2>
+    <p>Goa Package - ₹15,000</p>
+    <p>Manali Package - ₹20,000</p>
+
+    <button>Book Now</button>
+
+</body>
+</html>
